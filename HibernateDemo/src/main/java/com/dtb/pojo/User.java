@@ -217,5 +217,10 @@ public class User implements Serializable {
     public String toString() {
         return "com.dtb.pojo.User[ id=" + id + " ]";
     }
+
+
+    public void testFunc (){
+        System.out.println("hello world");
+    }
     
 }
